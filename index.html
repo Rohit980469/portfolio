@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohit — CS Engineer & Digital Creator</title>
+  <meta name="description" content="Portfolio of Rohit — Computer Science Engineering student specializing in AI/ML, Python developer, and digital marketing creative.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+<body>
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav-bar" id="main-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo">Rohit.</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" id="nav-home">Home</a></li>
+        <li><a href="skills.html" id="nav-skills">Skills</a></li>
+        <li><a href="projects.html" id="nav-projects">Projects</a></li>
+        <li><a href="contact.html" id="nav-contact">Profiles</a></li>
+      </ul>
+
+      <div style="display:flex;align-items:center;gap:16px;">
+        <a href="https://www.upwork.com/freelancers/~017719bcc441f32029" target="_blank" rel="noopener" class="nav-cta" id="nav-upwork-cta">
+          <iconify-icon icon="simple-icons:upwork" style="margin-right:6px;"></iconify-icon> Hire Me
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with 3D Tubes -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="tubes-canvas"></canvas>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content" id="hero-content">
+      <div class="hero-image-col reveal">
+        <div class="hero-image-wrapper">
+          <img src="assets/images/profile-placeholder.webp" alt="Rohit - Profile Picture" id="hero-profile-img" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22400%22%20viewBox%3D%220%200%20300%20400%22%3E%3Crect%20fill%3D%22%230a1128%22%20width%3D%22300%22%20height%3D%22400%22%2F%3E%3Ccircle%20fill%3D%22%231a2650%22%20cx%3D%22150%22%20cy%3D%22150%22%20r%3D%2270%22%2F%3E%3Cpath%20fill%3D%22%231a2650%22%20d%3D%22M40%20400v-30c0-44%2036-80%2080-80h60c44%200%2080%2036%2080%2080v30H40z%22%2F%3E%3C%2Fsvg%3E';">
+        </div>
+      </div>
+
+      <div class="hero-text-col">
+        <div class="reveal">
+          <p class="section-label" style="justify-content:flex-start;">CS Engineering • AI/ML • Digital Creator</p>
+        </div>
+
+        <div class="reveal" style="transition-delay:150ms;">
+          <h1 class="hero-name font-serif">Rohit</h1>
+        </div>
+
+        <div class="reveal" style="transition-delay:300ms;">
+          <p class="hero-tagline">Engineer. Creator. Marketer.</p>
+        </div>
+
+        <div class="reveal" style="transition-delay:450ms;">
+          <p class="hero-bio">
+            As a Computer Science Engineering student at Geeta University specializing in AI and ML, I balance technical expertise in Python, C++, and Pandas with a creative flair for digital marketing and photo design. Dedicated to solving complex algorithmic problems while utilizing skills in content strategy and visual storytelling to build—and market—innovative solutions.
+          </p>
+        </div>
+
+        <div class="reveal hero-actions" style="transition-delay:600ms;">
+          <a href="projects.html" class="light-beam-btn" id="hero-cta-projects">
+            <span class="btn-border"></span>
+            <span class="btn-bg"></span>
+            <span class="btn-shine"></span>
+            <span class="btn-text">
+              View Projects
+              <iconify-icon icon="lucide:arrow-right" width="16"></iconify-icon>
+            </span>
+          </a>
+          <a href="contact.html" class="btn-outline" id="hero-cta-profiles">
+            <iconify-icon icon="lucide:globe" width="16"></iconify-icon>
+            My Profiles
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Hint -->
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Brief highlight section -->
+  <section class="section" style="padding-top:80px;">
+    <div class="container" style="text-align:center;">
+      <div class="reveal" style="max-width:700px;margin:0 auto;">
+        <h2 class="section-title font-serif">
+          Blending backend logic <br>
+          <span style="font-style:italic;color:var(--violet);">with aesthetic design</span>
+        </h2>
+        <p class="section-subtitle" style="margin:20px auto 0;">
+          This unique blend allows me to approach technical challenges with a user-centric, market-aware perspective — building solutions that work beautifully and sell effectively.
+        </p>
+      </div>
+
+      <!-- Quick stats -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:24px;max-width:600px;margin:60px auto 0;">
+        <div class="reveal" style="transition-delay:100ms;">
+          <div style="font-size:2.5rem;font-weight:700;color:white;font-family:var(--font-serif);">4+</div>
+          <div style="font-size:0.8rem;color:var(--text-secondary);margin-top:4px;">Core Skills</div>
+        </div>
+        <div class="reveal" style="transition-delay:200ms;">
+          <div style="font-size:2.5rem;font-weight:700;color:white;font-family:var(--font-serif);">3+</div>
+          <div style="font-size:0.8rem;color:var(--text-secondary);margin-top:4px;">Projects</div>
+        </div>
+        <div class="reveal" style="transition-delay:300ms;">
+          <div style="font-size:2.5rem;font-weight:700;color:white;font-family:var(--font-serif);">3</div>
+          <div style="font-size:0.8rem;color:var(--text-secondary);margin-top:4px;">Platforms</div>
+        </div>
+      </div>
+    </div>
+    <div class="dot-pattern"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">ROHIT.</div>
+        <div class="footer-time">
+          <span id="footer-time">--:-- --</span>
+          <span class="sep"></span>
+          <span>India</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Rohit980469" target="_blank" rel="noopener" id="footer-github">GitHub</a>
+        <a href="https://www.upwork.com/freelancers/~017719bcc441f32029" target="_blank" rel="noopener" id="footer-upwork">Upwork</a>
+        <a href="https://www.behance.net/rohit9991/services" target="_blank" rel="noopener" id="footer-behance">Behance</a>
+        <p class="footer-copy">&copy; 2025 Rohit. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize 3D Tubes Background
+    (async function() {
+      const canvas = document.getElementById('tubes-canvas');
+      if (!canvas) return;
+      try {
+        const module = await import('https://cdn.jsdelivr.net/npm/threejs-components@0.0.19/build/cursors/tubes1.min.js');
+        const TubesCursor = module.default;
+        const app = TubesCursor(canvas, {
+          tubes: {
+            colors: ["#4a2dbd", "#0ea5e9", "#7c3aed"],
+            lights: {
+              intensity: 180,
+              colors: ["#6366f1", "#0ea5e9", "#a855f7", "#3b82f6"]
+            }
+          }
+        });
+        // Click to randomize colors
+        canvas.parentElement.addEventListener('click', (e) => {
+          if (e.target.closest('a, button')) return;
+          const rc = (n) => Array.from({length: n}, () => '#' + Math.floor(Math.random()*16777215).toString(16).padStart(6,'0'));
+          app.tubes.setColors(rc(3));
+          app.tubes.setLightsColors(rc(4));
+        });
+      } catch(err) {
+        console.warn('Tubes background failed to load:', err);
+        canvas.style.background = 'radial-gradient(ellipse at center, #0a1a3a 0%, #050a18 70%)';
+      }
+    })();
+  </script>
+</body>
+</html>

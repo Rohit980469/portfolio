@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profiles &amp; Contact — Rohit</title>
+  <meta name="description" content="Connect with Rohit on Upwork and Behance — freelance development and design services.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+<body>
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav-bar" id="main-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" id="nav-logo">Rohit.</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" id="nav-home">Home</a></li>
+        <li><a href="skills.html" id="nav-skills">Skills</a></li>
+        <li><a href="projects.html" id="nav-projects">Projects</a></li>
+        <li><a href="contact.html" id="nav-contact">Profiles</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:16px;">
+        <a href="https://www.upwork.com/freelancers/~017719bcc441f32029" target="_blank" rel="noopener" class="nav-cta" id="nav-upwork-cta">
+          <iconify-icon icon="simple-icons:upwork" style="margin-right:6px;"></iconify-icon> Hire Me
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+    <!-- Header -->
+    <section class="section" style="padding-top:160px;padding-bottom:40px;">
+      <div class="container" style="text-align:center;">
+        <div class="reveal" style="max-width:600px;margin:0 auto;">
+          <p class="section-label" style="justify-content:center;">Connect</p>
+          <h1 class="section-title font-serif">Find Me Online</h1>
+          <p class="section-subtitle" style="margin:0 auto;">Available for freelance work and creative collaborations. Reach out through my professional profiles below.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile Cards -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="profiles-grid">
+
+          <!-- Upwork -->
+          <div class="profile-card reveal" style="transition-delay:100ms;" id="upwork-card">
+            <div class="profile-icon upwork">
+              <iconify-icon icon="simple-icons:upwork" width="32"></iconify-icon>
+            </div>
+            <h3>Upwork</h3>
+            <p>Hire me for freelance projects — Python development, web development, data analysis, and digital marketing services. Professional delivery with client-focused communication.</p>
+            <a href="https://www.upwork.com/freelancers/~017719bcc441f32029" target="_blank" rel="noopener" class="light-beam-btn" id="upwork-profile-btn" style="--btn-glow-color:rgba(20,163,0,0.3);">
+              <span class="btn-border"></span>
+              <span class="btn-bg"></span>
+              <span class="btn-shine"></span>
+              <span class="btn-text">
+                Visit Upwork Profile
+                <iconify-icon icon="lucide:external-link" width="14"></iconify-icon>
+              </span>
+            </a>
+          </div>
+
+          <!-- Behance -->
+          <div class="profile-card reveal" style="transition-delay:250ms;" id="behance-card">
+            <div class="profile-icon behance">
+              <iconify-icon icon="simple-icons:behance" width="32"></iconify-icon>
+            </div>
+            <h3>Behance</h3>
+            <p>Explore my design portfolio — poster designs, visual branding, and creative marketing materials. Showcasing my skills in graphic design and visual storytelling.</p>
+            <a href="https://www.behance.net/rohit9991/services" target="_blank" rel="noopener" class="light-beam-btn" id="behance-profile-btn" style="--btn-glow-color:rgba(5,62,255,0.3);">
+              <span class="btn-border"></span>
+              <span class="btn-bg"></span>
+              <span class="btn-shine"></span>
+              <span class="btn-text">
+                Visit Behance Profile
+                <iconify-icon icon="lucide:external-link" width="14"></iconify-icon>
+              </span>
+            </a>
+          <!-- GitHub -->
+          <div class="profile-card reveal" style="transition-delay:400ms;" id="github-card">
+            <div class="profile-icon github">
+              <iconify-icon icon="simple-icons:github" width="32"></iconify-icon>
+            </div>
+            <h3>GitHub</h3>
+            <p>Check out my code repositories — C++, Python scripts, algorithms, and web development projects. See my technical problem-solving skills in action.</p>
+            <a href="https://github.com/Rohit980469" target="_blank" rel="noopener" class="light-beam-btn" id="github-profile-btn" style="--btn-glow-color:rgba(255,255,255,0.2);">
+              <span class="btn-border"></span>
+              <span class="btn-bg"></span>
+              <span class="btn-shine"></span>
+              <span class="btn-text">
+                Visit GitHub Profile
+                <iconify-icon icon="lucide:external-link" width="14"></iconify-icon>
+              </span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="section" style="padding:60px 0 100px;">
+      <div class="container" style="text-align:center;">
+        <div class="reveal" style="max-width:700px;margin:0 auto;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--radius-lg);padding:60px 40px;backdrop-filter:blur(12px);">
+          <iconify-icon icon="lucide:mail" width="40" style="color:var(--violet);margin-bottom:20px;display:block;"></iconify-icon>
+          <h2 class="font-serif" style="font-size:clamp(1.5rem,4vw,2.5rem);color:white;margin-bottom:12px;">
+            Let's build something <span style="font-style:italic;color:var(--violet);">extraordinary</span>
+          </h2>
+          <p style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;max-width:480px;margin:0 auto 32px;">
+            Whether you need a Python script, a stunning poster, or a full digital marketing strategy — I'm ready to deliver results that stand out.
+          </p>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <a href="https://www.upwork.com/freelancers/~017719bcc441f32029" target="_blank" rel="noopener" class="light-beam-btn" id="contact-cta-hire">
+              <span class="btn-border"></span>
+              <span class="btn-bg"></span>
+              <span class="btn-shine"></span>
+              <span class="btn-text">
+                Hire Me on Upwork
+                <iconify-icon icon="lucide:arrow-right" width="16"></iconify-icon>
+              </span>
+            </a>
+            <a href="projects.html" class="btn-outline" id="contact-cta-projects">
+              <iconify-icon icon="lucide:folder" width="16"></iconify-icon>
+              View Projects
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="dot-pattern"></div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">ROHIT.</div>
+        <div class="footer-time">
+          <span id="footer-time">--:-- --</span>
+          <span class="sep"></span>
+          <span>India</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Rohit980469" target="_blank" rel="noopener" id="footer-github">GitHub</a>
+        <a href="https://www.upwork.com/freelancers/~017719bcc441f32029" target="_blank" rel="noopener" id="footer-upwork">Upwork</a>
+        <a href="https://www.behance.net/rohit9991/services" target="_blank" rel="noopener" id="footer-behance">Behance</a>
+        <p class="footer-copy">&copy; 2025 Rohit. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
